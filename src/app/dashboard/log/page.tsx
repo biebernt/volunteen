@@ -11,6 +11,7 @@ import { formatDate, formatStamp, formatTimeRange, isPast } from "@/lib/time";
 import type { Registration } from "@/lib/types";
 
 export const metadata: Metadata = { title: "Quest Log" };
+
 export default async function QuestLogPage({
   searchParams,
 }: {
